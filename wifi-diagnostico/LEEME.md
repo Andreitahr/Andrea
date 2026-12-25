@@ -2,9 +2,9 @@
 
 1. Conéctate por Wi-Fi en el lugar donde más falla.
 2. Ejecuta el script:
-   - **Windows:** abre PowerShell en esta carpeta → `powershell -ExecutionPolicy Bypass -File .\diagnostico-wifi.ps1`
+   - **Windows:** abre `diagnostico-wifi.ps1`, copia todo su texto, pégalo en PowerShell y presiona Enter (no hace falta descargar el archivo).
    - **Mac/Linux:** `bash diagnostico-wifi.sh`
-3. Comparte el archivo `reporte-wifi.txt` que se genera.
+3. El reporte queda en el Escritorio (`reporte-wifi.txt`) y en el portapapeles: pégalo en el chat.
 
 ## Cómo leer el resultado
 
